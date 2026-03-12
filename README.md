@@ -1,4 +1,4 @@
-📄 Lab Activity 3.2 — Analyzing Annual Rainfall Variability Using Variance and Standard Deviation
+## 📄 Lab Activity 3.2 — Analyzing Annual Rainfall Variability Using Variance and Standard Deviation
 🎯 Objective
 To analyze the variability and consistency of annual rainfall across five selected Indian states using Variance and Standard Deviation (via NumPy and Pandas), and to understand how rainfall fluctuations impact agriculture and water resource management.
 
